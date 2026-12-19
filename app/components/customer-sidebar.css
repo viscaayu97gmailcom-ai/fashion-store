@@ -1,0 +1,140 @@
+.customer-sidebar {
+  width: 280px;
+  min-width: 280px;
+  box-sizing: border-box;
+
+  min-height: 100vh;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 38px 22px;
+
+  background: #f1eee8;
+  border-right: 1px solid #e7e1d9;
+  color: #38342f;
+  z-index: 20;
+}
+
+.customer-sidebar-brand {
+  color: #38342f;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  letter-spacing: 2px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.customer-sidebar-brand span {
+  color: #b99f8c;
+}
+
+.customer-sidebar-divider {
+  height: 1px;
+  width: 100%;
+  background: #dfd8cf;
+  margin: 28px 0;
+}
+
+.customer-sidebar-label {
+  color: #999087;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.customer-sidebar-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.customer-sidebar-link,
+.customer-sidebar-logout {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  min-height: 45px;
+  padding: 0 13px;
+  color: #766e67;
+  background: transparent;
+  text-decoration: none;
+  border: none;
+  font-family: inherit;
+  font-size: 12px;
+  text-align: left;
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+
+.customer-sidebar-link:hover,
+.customer-sidebar-logout:hover {
+  background: #e8e1d8;
+  color: #38342f;
+}
+
+.customer-sidebar-link.active {
+  background: #38342f;
+  color: #fff;
+}
+
+.customer-sidebar-icon {
+  width: 20px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.customer-sidebar-bottom {
+  margin-top: auto;
+}
+
+.customer-sidebar-logout {
+  color: #9c6b61;
+}
+
+.customer-sidebar-logout:hover {
+  color: #854b40;
+  background: #eadbd5;
+}
+
+/* Responsive */
+@media (max-width: 750px) {
+  .customer-sidebar {
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+    height: auto;
+    position: relative;
+    padding: 20px;
+  }
+
+  .customer-sidebar-brand {
+    font-size: 25px;
+  }
+
+  .customer-sidebar-divider {
+    margin: 16px 0;
+  }
+
+  .customer-sidebar-navigation {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .customer-sidebar-link {
+    width: auto;
+    min-height: 40px;
+  }
+
+  .customer-sidebar-bottom {
+    margin-top: 10px;
+  }
+
+  .customer-sidebar-bottom .customer-sidebar-divider {
+    margin: 14px 0;
+  }
+}

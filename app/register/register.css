@@ -1,0 +1,267 @@
+
+.register-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #faf8f5;
+  color: #36352f;
+}
+
+/* Left visual section */
+
+.register-visual {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(46, 44, 37, 0.25), rgba(46, 44, 37, 0.45)),
+    url("https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85");
+  background-size: cover;
+  background-position: center;
+}
+
+.register-visual-overlay {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 45px 9%;
+  color: #fff;
+}
+
+.register-logo,
+.register-mobile-logo {
+  font-family: Georgia, serif;
+  font-size: 27px;
+  letter-spacing: 5px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.register-visual-text {
+  max-width: 420px;
+  margin-bottom: 50px;
+}
+
+.register-visual-text span {
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.register-visual-text h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 4vw, 58px);
+  line-height: 1.15;
+  font-weight: 400;
+  margin: 20px 0;
+}
+
+.register-visual-text p {
+  max-width: 330px;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #eeeae3;
+}
+
+.register-visual-caption {
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+/* Right form section */
+
+.register-form-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 45px 8%;
+}
+
+.register-form-container {
+  width: 100%;
+  max-width: 410px;
+}
+
+.register-mobile-logo {
+  display: none;
+  color: #55574d;
+  margin-bottom: 35px;
+}
+
+.register-heading {
+  margin-bottom: 28px;
+}
+
+.register-heading > span {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #999486;
+}
+
+.register-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 40px;
+  font-weight: 400;
+  margin: 12px 0;
+}
+
+.register-heading p {
+  color: #89857d;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* Form fields */
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.register-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.register-field label {
+  font-size: 12px;
+  color: #55534c;
+}
+
+.register-field input {
+  width: 100%;
+  height: 46px;
+  padding: 0 14px;
+  border: 1px solid #e2ddd5;
+  outline: none;
+  background: #fff;
+  color: #36352f;
+  font-size: 12px;
+}
+
+.register-field input:focus {
+  border-color: #888979;
+}
+
+.register-field input::placeholder {
+  color: #aaa69d;
+}
+
+.register-password-wrapper {
+  position: relative;
+}
+
+.register-password-wrapper input {
+  padding-right: 65px;
+}
+
+.register-show-password {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #858176;
+  font-size: 11px;
+}
+
+.register-field-hint {
+  font-size: 10px;
+  color: #999486;
+}
+
+/* Feedback message */
+
+.register-message {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #68745e;
+  background: #eef0e9;
+  border: 1px solid #dce2d3;
+  padding: 11px 13px;
+}
+
+/* Submit button */
+
+.register-submit {
+  height: 49px;
+  border: 1px solid #56584d;
+  background: #56584d;
+  color: #fff;
+  cursor: pointer;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  margin-top: 4px;
+  transition: 0.2s;
+}
+
+.register-submit:hover {
+  background: #414238;
+}
+
+/* Links and footer */
+
+.register-login-text {
+  text-align: center;
+  font-size: 12px;
+  color: #858176;
+  margin-top: 25px;
+}
+
+.register-login-text a {
+  color: #55574d;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.register-back-shop {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  color: #858176;
+  font-size: 11px;
+  margin-top: 22px;
+}
+
+.register-back-shop:hover {
+  color: #36352f;
+}
+
+.register-footer {
+  border-top: 1px solid #e8e3dc;
+  padding-top: 18px;
+  text-align: center;
+  color: #aaa69d;
+  font-size: 10px;
+  margin-top: 35px;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+  .register-page {
+    grid-template-columns: 1fr;
+  }
+
+  .register-visual {
+    display: none;
+  }
+
+  .register-form-section {
+    min-height: 100vh;
+    padding: 40px 7%;
+  }
+
+  .register-mobile-logo {
+    display: inline-block;
+  }
+}
+
+@media (max-width: 480px) {
+  .register-heading h2 {
+    font-size: 34px;
+  }
+}

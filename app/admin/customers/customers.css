@@ -1,0 +1,258 @@
+
+.customer-admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #faf8f5;
+  color: #34352f;
+  font-family: Arial, sans-serif;
+}
+
+.customer-sidebar {
+  width: 196px;
+  flex-shrink: 0;
+  background: #56584d;
+  color: white;
+  padding: 29px 17px;
+}
+
+.customer-brand {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  letter-spacing: 3px;
+  margin-bottom: 55px;
+}
+
+.customer-menu-label,
+.customer-eyebrow {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #99978b;
+}
+
+.customer-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 20px;
+}
+
+.customer-navigation a {
+  padding: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 11px;
+  transition: 0.2s;
+}
+
+.customer-navigation a:hover,
+.customer-navigation a.active {
+  background: #77796c;
+}
+
+.customer-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.customer-topbar {
+  min-height: 106px;
+  padding: 27px 35px;
+  border-bottom: 1px solid #e9e5df;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.customer-topbar h1 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: normal;
+  margin-top: 9px;
+}
+
+.customer-admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.customer-admin-profile div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  text-align: right;
+  font-size: 11px;
+}
+
+.customer-admin-profile span {
+  color: #999;
+  font-size: 9px;
+}
+
+.customer-admin-profile button,
+.customer-refresh {
+  border: 1px solid #ddd8d0;
+  padding: 11px 15px;
+  background: transparent;
+  color: #34352f;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.customer-content {
+  padding: 38px 35px;
+}
+
+.customer-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 26px;
+}
+
+.customer-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  font-weight: normal;
+  margin: 13px 0 7px;
+}
+
+.customer-heading p {
+  color: #999;
+  font-size: 11px;
+}
+
+.customer-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 40px;
+}
+
+.customer-stat-card {
+  padding: 23px 18px;
+  background: white;
+  border: 1px solid #e9e5df;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.customer-stat-card span {
+  color: #888;
+  font-size: 10px;
+}
+
+.customer-stat-card strong {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: normal;
+}
+
+.customer-stat-card small {
+  color: #aaa;
+  font-size: 9px;
+}
+
+.customer-list-section {
+  margin-bottom: 35px;
+}
+
+.customer-list-heading {
+  margin-bottom: 20px;
+}
+
+.customer-list-heading h3 {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: normal;
+  margin-top: 10px;
+}
+
+.customer-search {
+  margin-bottom: 15px;
+}
+
+.customer-search input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #dedbd4;
+  background: white;
+  color: #34352f;
+  font-size: 11px;
+  outline: none;
+}
+
+.customer-search input:focus {
+  border-color: #77796c;
+}
+
+.customer-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border: 1px solid #e9e5df;
+}
+
+.customer-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+.customer-table th {
+  padding: 15px;
+  background: #f4f1eb;
+  color: #888;
+  font-size: 9px;
+  letter-spacing: 1px;
+  text-align: left;
+}
+
+.customer-table td {
+  padding: 18px 15px;
+  border-top: 1px solid #eee;
+  font-size: 10px;
+}
+
+.customer-table td strong {
+  font-size: 11px;
+}
+
+.customer-message,
+.customer-error {
+  padding: 22px;
+  background: white;
+  border: 1px solid #e9e5df;
+  font-size: 11px;
+}
+
+.customer-error {
+  color: #b33;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 750px) {
+  .customer-sidebar {
+    width: 140px;
+  }
+
+  .customer-content {
+    padding: 25px 18px;
+  }
+
+  .customer-topbar {
+    padding: 20px 18px;
+  }
+
+  .customer-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .customer-stat-grid {
+    grid-template-columns: 1fr;
+  }
+}
